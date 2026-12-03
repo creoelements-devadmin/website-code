@@ -225,6 +225,10 @@ export const ClientsLogo = [
     name: "Bank of Baroda",
     url: "https://creo-elements.com/blogs/wp-content/uploads/2026/10/bob.png"
   },
+  {
+    name: "Nadirshaw Construction Machinery LLP",
+    url: "https://creo-elements.com/blogs/wp-content/uploads/2026/12/download.png"
+  },
    
 ];
 
